@@ -52,7 +52,7 @@ jobs:
           chmod +x CaijiBeijingip.sh
 
       # ==========【修复：生成到ip文件夹，python脚本才能读到】==========
-      - name: 临时生成北京电信IP段配置文件(来自Secret，不存入仓库)
+      - name: 临时生成北京联通IP段配置文件(来自Secret，不存入仓库)
         env:
           BJLT_IP_CONTENT: ${{ secrets.BJLT_IP_CONFIG }}
         run: |
